@@ -1,6 +1,8 @@
 # ps8.py
 # Completed by: Harris Adam
 
+
+
 # Please read the README completely before getting started
 # Please make sure you read Chapter 6 of CCSPiP
 # You will probably need all of these imports, with the possible exception of itertools
